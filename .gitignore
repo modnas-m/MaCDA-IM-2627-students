@@ -1,0 +1,7 @@
+*.rvt
+*.rfa
+*.rte
+*.3dm
+*.3dmbak
+*.ifc
+.env
